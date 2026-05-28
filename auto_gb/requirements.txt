@@ -1,0 +1,9 @@
+# auto_gb + soft_etr (env A). Modern, unpinned -- works on Apple Silicon arm64.
+# env A also hosts the mlxb component (see mlxb/requirements.txt: mlx + mlx-boosting).
+torch
+jax
+xgboost
+scikit-learn
+numpy
+pandas
+tqdm

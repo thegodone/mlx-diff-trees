@@ -1,0 +1,7 @@
+# mlxb: differentiable layer over mlx-boosting (env A, Apple GPU).
+# Shares env A with auto_gb + soft_etr.
+mlx
+mlx-boosting
+xgboost
+scikit-learn
+numpy

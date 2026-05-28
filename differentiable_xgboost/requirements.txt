@@ -1,0 +1,10 @@
+# differentiable_xgboost (env B, Python 3.11, Apple GPU via Metal).
+# The original kiwi-src repo pinned tensorflow==2.7.0 / scikit-learn==0.24.2 /
+# xgboost==1.5.0. We use TF 2.15.1 -- the last release that bundles Keras 2
+# natively AND still works with the tensorflow-metal GPU plugin on Apple Silicon
+# (TF 2.16+ defaults to Keras 3 and breaks this 2021-era subclassed-Model code).
+# Needs Python 3.11 (TF 2.15 has no 3.12 wheels).
+tensorflow==2.15.1
+tensorflow-metal==1.1.0
+scikit-learn
+xgboost
